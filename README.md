@@ -32,7 +32,7 @@ This project predicts whether the SpaceX Falcon 9 first-stage booster will land 
 - **Payload Sweet Spot:** Highest recovery rates occur within the **2,000 – 5,500 kg** payload weight window.
 - **Hardware Maturity:** Newer booster iterations (Block 5) show significantly higher landing reliability compared to early flight variants.
 
-## Tech Stack
+## Tools & Technologies Used
 - **Languages:** Python, SQL
 - **Libraries:** Pandas, NumPy, Scikit-Learn, BeautifulSoup, Requests, Seaborn, Matplotlib, Folium, Plotly Dash
 - **Database:** SQLite
