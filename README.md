@@ -1,4 +1,4 @@
-# IBM-Applied-Data-Science-Capstone
+# SpaceX Falcon 9 Landing Prediction - IBM Applied Data Science Capstone
 
 ## Summary
 This project predicts whether the SpaceX Falcon 9 first-stage booster will land successfully after launch. Since SpaceX reuses the first stage, predicting landing outcomes helps estimate the overall launch cost-enabling commercial competitors to evaluate launch pricing strategies.
